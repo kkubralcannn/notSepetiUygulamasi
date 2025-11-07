@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Not Sepeti</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css"
+        integrity="sha512-1PKOgIY59xJ8Co8+NE6FZ+LOAZKjy+KY8iq0G4B3CyeY6wYHN3yt9PW0XpSriVlkMXe40PTKnXrLnZ9+fkDaog=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- cdnjs den 5.14.0 ı alıp copy paste yaptık ekle ıcın "font awesome"-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@400;700&display=swap" rel="stylesheet">
+    <!--google fonttan yazı tıpının lınkını alıp hazır buraya copy paste yaptık-->
+
+</head>
+<link rel="stylesheet" href="index.css"><!-- CSS-HTML ENTEGRE ARTIK BU SEKILDE YAPICAKSIN-->
+
+<body>
+    <header class="header"><!--Sınıf adı header olan bır header olusturdu. -->
+        <h1 class="main-title"><!--h1 in sınıf adı main title-->
+            Not Sepeti<!--title(baslik)-->
+        </h1>
+    </header>
+    <form class="gorev-form" action="#">
+        <!--Notlarımı gırecegım bır form lazım onu olusturmalıyım bunu css de .header,.gorev-formda yazdım.-->
+        <!-- ingilizcedeki olumsuz not ıle turkcedekı not karısmasın dıye bız gorev kelımesini kullanıcaz-->
+        <input type="text" class="form-item input-gorev" placeholder="Notu Giriniz">
+        <button class="form-item btn-gorev-ekle" type="submit"><!--formu onaylamaya yarıcak bu buton-->
+            <i
+                class="far fa-plus-square"></i><!-- ekle kısmında + seklınde ekleme butonu gozukmesı ıcın kullandık. hazır kullandık copy paste-->
+            <!-- font icons diye aratıp buldum. direk ekle yazısı olarak gorunmesın dıyesekil acısınden -->
+        </button>
+
+
+    </form>
+    <!--yukarıda formumuzda notları gorevlerı eklıcez bunları gösterecegimiz bir alan yapmamız lazım-->
+    <div class="gorev-container">
+        <!--constainer bır suru gorev ele alırken asagıda yenı olusturdugum gorev-item tek satırı ele alcak-->
+        <ul class="gorev-listesi"><!--görevlerimi listeleyecegım liste-->
+            <div class="gorev-item">
+                <!-- tamamlanmıs gorevlerın ustune cızgı atmak ıcın bu sınıfı burda bu sekılde kullandım.-->
+                <!--görevin kendisi ,tamamlandı butonu,silme butonunu bır arada tutmak ıcın dıv oluşturdum.bunun adı görev-item-->
+                <li class="gorev-tanim">Markete Git</li>
+                <button class="gorev-btn"> <!--tamamlandı butonu-->
+                    <i class="far fa-check-square"></i>
+                    <!--tamamlandı kısmında tamamlandı butonu tik seklınde  gozukmesı ıcın kullandık font awesome check square-->
+                </button>
+                <button class="gorev-btn gorev-btn-sil">
+                    <i class="far fa-trash-alt"></i>
+                    <!--silme kısmında cöp kovası butonu cöp seklınde  gozukmesı ıcın kullandık font awesome trash-alt-->
+                </button>
+            </div>
+            <div class="gorev-item">
+                <li class="gorev-tanim">Kitap Oku</li>
+                <button class="gorev-btn gorev-btn-tamamlandi">
+                    <i class="far fa-check-square"></i>
+                </button>
+                <button class="gorev-btn gorev-btn-sil">
+                    <i class="far fa-trash-alt"></i>
+                </button>
+
+            </div>
+
+        </ul>
+
+
+        </ul>
+
+
+    </div>
+    <script src="index.js"></script>
+</body>
+
+</html>

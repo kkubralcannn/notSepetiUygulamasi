@@ -1,0 +1,168 @@
+:root {
+    /* renklerımı burada tutacagım renklerımı degıstırmek ıstedıgımde dırek burdan halledebılırım kodda tek tek degiştirmek yerıne*/
+    --main-color: rgb(241, 15, 143);
+    /*ana rengim*/
+    --main-color-light: rgb(238, 230, 235);
+    /*ana rengin biraz daha acık hali alfa degerı az hali*/
+    --accent-color: rgb(199, 237, 124);
+    --accent-color-light: rgb(229, 239, 238);
+}
+
+
+* {
+    /*sayfamızda bulunan tüm elemanları
+ sag sol bosluk olayını sıfırladık sol ust koseye yapısık tum durumlar*/
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+
+body {
+    /**/
+    font-family: "Open Sans", sans-serif;
+    /* body nin icerisindeki tüm yazı tiplerini open sans olarak degiştirir.*/
+    background-image: linear-gradient(to bottom right, var(--main-color), var(--main-color-light));
+    /*arka plan rengi*/
+    /*gecıslı bır renk ıstıyorum to botttom right yukarıdan koyu asagı dogru light renge gecısı sagladı yukarudakı tanımlı renklerı kullandık!!*/
+    background-repeat: no-repeat;
+    /*tekrar etmesın (ana ekrandakı bu gecısın bır kez olması ıcın)*/
+    min-height: 100vh;
+    /*ekranın yarısında bu olay gorunmesın tamamında bu renk durumu gorunsun dıye yukseklıgı ıle oynadım tüm ekrana yansıdı*/
+}
+
+.main-title {
+    /*ana baslık*/
+    font-size: 3rem;
+    /* not sepetı baslıgının boyutu*/
+    color: white;
+    /*ana baslık rengı beyaz */
+}
+
+.header,
+.gorev-form {
+    min-height: 20vh;
+    /*minimum yükseklık ekranın %20 si kadar */
+    margin: .5rem;
+    /*aradakı bosluk*/
+    display: flex;
+    /*elemanları ortalamak ıcın text align de diyabılırsın.*/
+    justify-content: center;
+    /*ikiside ortaya gelsin*/
+    align-items: center;
+    /**/
+}
+
+.form-item {
+    padding: .5rem;
+    /*kenar bosluklar*/
+    font-size: 1.5rem;
+    /*yazı tıpı*/
+    border: none;
+    /*border kenarlıktan kurtulduk*/
+    background-color: white;
+    outline: none;
+    /*focus oldugunda cıkan yapıyı da none yaptım*/
+}
+
+.btn-gorev-ekle {
+    /*butona verdıgım ısım*/
+
+    color: var(--accent-color);
+    /*+ ekle butonun rengi*/
+    cursor: pointer;
+    /*eklenın uzerıne geldıgımızde el ısaretı cıkması ıcın */
+
+}
+
+.btn-gorev-ekle:hover {
+    /*uzerıne geldıgımde asagıdakı durumlar olsun diye burayı actım. */
+    color: white;
+    /*arka plan rengini*/
+    background-color: var(--accent-color);
+    /*yazı rengını degiştirdim.*/
+
+}
+
+.gorev-container {
+    /*elemanlar var burda markete git temzilik yap gibi*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /*bu yaptıklarımız ile tam ortaladık*/
+
+}
+
+.gorev-listesi {
+    list-style: none;
+    /*görev listesindekı noktadan lıst style dan kurtulmak ıcın yaptık*/
+    min-width: 40%;
+    /*min gencıslık degegrı verdık ekraının %40 ı kadar görunsun*/
+    /*background-color: pink
+        listenın etrafının rengı*/
+
+}
+
+.gorev-item {
+    /*butonlarla gorevlerı yan yana getırmek ıcın */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /*bu ucu gorevı ve butonları yan yana getırdı.*/
+    margin: .5rem;
+    /**/
+    font-size: 1.2rem;
+    background-color: white;
+    /*listenın içeriğinin rengı her bır ıtemda olması ıcın buraya tanımladık*/
+    transition: .5s ease-in-out;
+    /* silinme geldıgınde daha yumusak bır gecı olması ıcın */
+}
+
+.gorev-tanim {
+    flex: 1;
+    /* görev basa cekılsın her kosulda silme ve correct butonu ıcerık kadar yer kaplasın diye flex 1*/
+    padding: 1rem;
+}
+
+.gorev-btn {
+
+    background-color: var(--accent-color);
+    outline: none;
+    border: none;
+    /*siyahlıklar vs gitti*/
+    font: size 1.2rem;
+    padding: 1.2rem;
+    /*iki buton bırbırınden ayrılması ıcın */
+
+}
+
+.gorev-btn-sil {
+    background-color: rgb(148, 206, 32);
+    /*sil butonuna farklı bır renk verdim*/
+}
+
+.gorev-tamamlandi {
+    /*ustune cızgı attıgım kısım sınıf*/
+    text-decoration: line-through;
+    /*görev tamamlandı da ypmıstık tamamalanmış görevı bununn sayesınde ustu cızılı sekılde gösteriyoruz.*/
+    opacity: 0.5;
+    /*bıraz daha silik yapıyor*/
+}
+
+/*i yapilarının tıklanmalarını iptal etmem lazım bunu css de yaparım asagıda ikisinde de far var sonrası farklı bu yuzde n*/
+/*i yapısı buton tipinin oldugu kısımdır ona tıklanmayı engelledık*/
+/*sınıf adı far olanlarda bunu yap demıs oldum .*/
+.far {
+    pointer-events: none;
+    /*yani farların tıklnma olayı olmasın*/
+    /*butonda yesil olan herhangı bı yere tıklanınca tıklanma console da yazıyor */
+
+}
+
+/*gorevı sıldıgımde kuculması ıcın bır sınıf actım */
+/*sil butına basıldıgında bu clası ılgılı dıve vermme lazım kı kaybolsun*/
+.kaybol {
+    transform: scale(0);
+    /* görunurken bi anda ortadan kaybolcak*/
+}
